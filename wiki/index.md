@@ -12,6 +12,7 @@ fuentes: ["../AGENTS.md"]
 ## Proyecto
 - [[estado-del-proyecto]] — código, ejecución local, verificaciones y publicación.
 - El agendamiento por WhatsApp para enviar soportes después de completar la solicitud aplica a Valledupar y Atánquez; detalles y destinos en [[estado-del-proyecto]] y [[decisiones]].
+- Al abrir una solicitud, el formulario selecciona la sede activa para dirigir los soportes al WhatsApp correspondiente; ver [[estado-del-proyecto]].
 - Propuestas no implementadas para rediseñar las tarjetas de “Nuestros Servicios”: ver [[decisiones]]; pendientes de aprobación.
 - Dirección de Valledupar confirmada y centralizada en el sitio: ver [[estado-del-proyecto]] y [[decisiones]].
 - La foto nueva de la fachada de Atánquez quedó seleccionada; el original y su inventario están en [[documentos-y-activos]].

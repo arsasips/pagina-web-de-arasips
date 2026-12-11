@@ -19,6 +19,7 @@ fuentes: ["../src/data/mockData.ts", "[[documentos-y-activos]]"]
 - **Implementado (2026-12-11):** después de completar el proceso de agendamiento, el paciente abre el WhatsApp de la sede elegida (Valledupar o Atánquez) desde la pantalla final y adjunta allí los soportes; la pantalla indica el número de destino y la página no los carga ni guarda. **Pendiente:** comprobar qué personas tienen acceso a las cuentas/dispositivos de WhatsApp para cumplir el requisito de que solo la trabajadora autorizada los vea.
 - **Pendiente de aprobación:** elegir o ajustar una de las tres propuestas visuales para las tarjetas de “Nuestros Servicios”. Ninguna variante está montada en la landing.
 - **Resuelto (2026-12-11):** dirección de Valledupar corregida en la tarjeta de sede del formulario de citas y vinculada a la fuente común de direcciones; las demás secciones ya usan esa misma dirección.
+- **Resuelto (2026-12-11):** al abrir el formulario se sincroniza la sede seleccionada para dirigir la solicitud y los soportes al WhatsApp correspondiente de Valledupar o Atánquez.
 - **Confirmado:** dependencias instaladas y `package-lock.json` creado. `npm run lint` y `npm run build` pasaron.
 - **Confirmado:** el commit inicial ya está en el repositorio público `arsasips/pagina-web-de-arasips`, rama `main`.
 - **Resuelto (2026-12-11; datos confirmados el 2026-11-06):** dirección y horarios de ambas sedes reflejados en la web; la tarjeta del formulario usa ahora la misma dirección confirmada de Valledupar que las demás secciones.

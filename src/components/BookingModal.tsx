@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { SERVICES_DATA, SEDES_DATA } from '../data/mockData';
 import { AppointmentRecord } from '../types';
 
@@ -45,6 +45,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({
   // Confirmation result
   const [createdAppointment, setCreatedAppointment] =
     useState<AppointmentRecord | null>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    setSede(preselectedSede || 'Valledupar');
+    setStep(1);
+    setCreatedAppointment(null);
+  }, [isOpen, preselectedSede]);
 
   if (!isOpen) return null;
 

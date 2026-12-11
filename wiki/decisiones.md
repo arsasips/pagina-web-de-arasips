@@ -9,6 +9,12 @@ fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas e
 
 # Decisiones
 
+## 2026-12-11 — Sincronizar la sede al abrir la solicitud de cita
+- **Solicitud del propietario:** aplicar en Valledupar el mismo proceso de finalizar la cita y adjuntar los soportes en WhatsApp.
+- **Decisión de implementación:** conservar el destino de WhatsApp basado en la sede de la solicitud y sincronizar la sede preseleccionada cada vez que se abre el formulario. Valledupar dirige a `+57 310 560 6873`; Atánquez a `+57 322 499 3463`.
+- **Límite confirmado previamente:** el paciente adjunta los documentos directamente en el chat; la página no los recibe ni almacena.
+- **Fuente:** propietario, conversación 2026-12-11; [[estado-del-proyecto]].
+
 ## 2026-12-11 — Usar la nueva fachada de Atánquez
 - **Confirmado por el propietario:** reemplazar la foto de fachada de Atánquez por `fachada nueva sede atanquez.jpeg`, disponible en `Docs/`.
 - **Decisión de implementación:** conservar la ruta técnica `public/images/sede-atanquez-fachada.jpeg` y sustituir su contenido por una copia idéntica del original elegido. La misma ruta la usan la portada y la tarjeta/detalle de sedes.
