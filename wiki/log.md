@@ -2,7 +2,7 @@
 tipo: registro
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-11-11
+actualizado: 2026-12-11
 tags: [log]
 fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 ---
@@ -143,3 +143,33 @@ fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 - Inspeccionado `2PROFESIONAL - SEDE ATANQUEZ.docx`: amplía biografías, confirma cinco perfiles profesionales y dos administrativos, con siete fotos. Se conservó el documento fuente en Docs.
 - Actualizadas fichas existentes sin duplicar sus nombres; añadidos Vanessa Judith Arias Arias (psicología) y Carmen Cecilia Paso Maestre (auxiliar de enfermería y admisiones). Incorporadas las biografías disponibles y fotos asociadas; el propietario confirmó autorización de la foto nueva.
 - Actualizados [[documentos-y-activos]], [[empresa]], [[pendientes]], [[estado-del-proyecto]] y [[decisiones]].
+## [2026-12-11] agendamiento | Selector de soportes para prueba local
+- A petición del propietario, añadido al paso de datos del agendamiento un selector temporal de hasta tres archivos PDF/JPG/PNG de 5 MB cada uno; muestra nombre y tamaño y valida extensión y tamaño en navegador.
+- Los archivos no se cargan a un servidor ni se agregan a la cita o al enlace de WhatsApp; se limpian al cerrar el modal. La prueba debe usar archivos ficticios.
+- Pendiente conectar un sistema institucional con autenticación y acceso exclusivo antes de recibir soportes reales. El propietario pidió probarlo en Valledupar; falta comprobarlo visual y funcionalmente en navegador.
+- Actualizados [[decisiones]], [[pendientes]], [[estado-del-proyecto]] y el índice.
+
+## [2026-12-11] revisión | Prueba local del agendamiento de Valledupar
+- Abierto el modal de agendamiento y avanzado hasta el paso 3 con Valledupar seleccionada; confirmado visualmente el campo de soportes y la advertencia para usar datos ficticios.
+- No se pudo seleccionar archivo con el navegador automatizado; queda la página abierta en el paso para que el propietario pueda probarlo manualmente. No se registró solicitud ni se abrió WhatsApp.
+- La compilación y comprobación TypeScript se ejecutan tras el ajuste visual.
+
+## [2026-12-11] verificación | Demostración de soportes locales
+- `npm run lint` pasó y `npm run build` compiló; Vite mantiene el aviso conocido de `__dirname`.
+- Recargada la vista y abierto de nuevo el formulario en Valledupar: aparece la advertencia de datos ficticios y el selector acepta la interacción, pero el navegador integrado no muestra el diálogo del sistema para terminar una selección de archivo.
+- El paso quedó abierto para prueba manual. No se seleccionaron soportes, no se registró ninguna solicitud y no se abrió WhatsApp.
+
+## [2026-12-11] ajuste | Envío directo de soportes por WhatsApp
+- Aclarado por el propietario que los pacientes deben adjuntar los soportes dentro del WhatsApp de la sede y que la web no debe conservarlos.
+- Retirado el selector local de archivos. Añadido en el paso 3 un botón de WhatsApp según sede y una indicación para adjuntar y enviar allí; no hay envío desde el sitio.
+- La restricción de acceso a la cuenta de WhatsApp depende de la configuración de esa cuenta/dispositivo y queda por verificar. Actualizados [[decisiones]], [[pendientes]] y [[estado-del-proyecto]].
+
+## [2026-12-11] ajuste | Enviar soportes al finalizar la cita
+- Por aclaración del propietario, el paciente debe completar primero el formulario y luego abrir WhatsApp para adjuntar los documentos a la solicitud.
+- Quitado el enlace de WhatsApp del paso de datos; la pantalla final ahora indica que se adjunten los soportes y ofrece abrir el chat de la sede para enviar la solicitud y los documentos.
+- Los soportes siguen fuera del sitio. Falta revisar la pantalla final en el navegador; no se envió ningún mensaje.
+
+## [2026-12-11] ajuste | Extender el proceso de soportes a Atánquez
+- Confirmado por el propietario que Atánquez debe tener el mismo flujo ya disponible para Valledupar.
+- Conservado el enrutamiento dinámico por sede y añadido el número de WhatsApp a la instrucción y confirmación: Atánquez `+57 322 499 3463`; Valledupar `+57 310 560 6873`.
+- En ambos casos el paciente debe adjuntar los soportes en WhatsApp; no se cargan en la página. No se envió ninguna solicitud ni mensaje.

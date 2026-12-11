@@ -2,12 +2,30 @@
 tipo: decisiones
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-11-19
+actualizado: 2026-12-11
 tags: [decisiones]
 fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas en conversación 2026-11-06"]
 ---
 
 # Decisiones
+
+## 2026-12-11 — Aplicar envío de soportes también a Atánquez
+- **Confirmado por el propietario:** el flujo de completar la solicitud y enviar los soportes por WhatsApp debe funcionar también al agendar en Atánquez.
+- **Decisión de implementación:** mantener el destino dinámico de WhatsApp por sede y mostrar en la instrucción/confirmación el número correspondiente; Atánquez abre `+57 322 499 3463`, Valledupar `+57 310 560 6873`. El paciente adjunta y envía los archivos manualmente dentro del chat.
+- **Límite:** la página no recibe ni almacena soportes; el acceso a la cuenta de WhatsApp lo administra la IPS.
+- **Fuente:** propietario, conversación 2026-12-11; [[estado-del-proyecto]].
+
+## 2026-12-11 — Enviar soportes directamente por WhatsApp
+- **Aclaración confirmada por el propietario:** los pacientes deben enviar sus soportes por WhatsApp y estos no deben quedar cargados en la página.
+- **Decisión de implementación:** quitar el selector de archivos del sitio. Solo después de completar el formulario, la pantalla final ofrece abrir el WhatsApp asociado a la sede elegida con los datos de la solicitud; el paciente adjunta y envía los documentos dentro de WhatsApp. No se cargan desde el navegador al sitio.
+- **Límite:** la página no puede restringir quién accede a la cuenta o dispositivo de WhatsApp; verificar que la cuenta esté disponible solo para la trabajadora indicada. El resto de datos de prueba de cita aún se guarda en el navegador.
+- **Fuente:** propietario, conversación 2026-12-11; [[pendientes]], [[estado-del-proyecto]].
+
+## 2026-12-11 — Demostrar carga temporal de soportes en agendamiento
+- **Confirmado por el propietario:** desea probar la carga de soportes para una cita en la sede Valledupar; previamente indicó que la persona que responde WhatsApp debería ser la única con acceso.
+- **Decisión de implementación:** mostrar un selector local de hasta tres archivos PDF/JPG/PNG (5 MB cada uno) en el paso de datos. Los archivos no se suben, no se agregan al registro guardado en `localStorage` ni al enlace de WhatsApp, y se limpian al cerrar el formulario. Mostrar una advertencia para usar archivos ficticios.
+- **Límite confirmado:** este prototipo no proporciona almacenamiento seguro, backend, inicio de sesión ni control de acceso para la trabajadora. Mantener la recepción de soportes reales pendiente hasta definir un sistema institucional protegido.
+- **Fuente:** propietario, conversación 2026-12-11; [[pendientes]], [[estado-del-proyecto]].
 
 ## 2026-11-12 — Tomar el azul de la paleta para títulos
 - **Confirmado por el propietario:** usar la imagen `Docs/.../PALETA DE COLORES.jpeg` como referencia de color para las letras.

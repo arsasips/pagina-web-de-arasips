@@ -2,7 +2,7 @@
 tipo: estado
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-11-19
+actualizado: 2026-12-11
 tags: [proyecto, estado]
 fuentes: ["../package.json", "../README.md", "../metadata.json"]
 ---
@@ -36,6 +36,8 @@ fuentes: ["../package.json", "../README.md", "../metadata.json"]
 - **Implementado localmente (2026-11-19):** misión y visión institucionales añadidas al inicio desde `Docs/.../mision y vision .jpeg`; directorio de ambas sedes actualizado con la información de sus DOCX y nueve fotos autorizadas. Se retiraron del directorio los perfiles de muestra sin respaldo. `npm run lint` y `npm run build` pasan (Vite mantiene su aviso conocido sobre `__dirname`). La vista previa integrada mostró `ERR_CONNECTION_TIMED_OUT`; el entorno del navegador no pudo conectarse al servidor local. No se ha publicado.
 - **Actualización de vista previa (2026-11-19):** confirmado por el propietario que misión y visión aplican a las dos sedes; se muestran en inicio como texto institucional compartido. Se permitió a Vite escuchar solo en `127.0.0.1:3000`; la página abrió en el navegador de vista previa y queda visible en esta sesión. La sección inicial se cargó correctamente. El logo local y la paleta compartida ya están integrados. No se ha publicado.
 - **Ajuste visual (2026-11-19):** las tarjetas del directorio ahora usan `object-contain` para mostrar completos los retratos de profesionales y personal administrativo; observado en la vista de Valledupar en escritorio. La revisión móvil sigue pendiente.
+- **Implementado localmente (2026-12-11):** por aclaración del propietario, retirado el selector local de archivos y se dejó la secuencia completa del formulario antes de abrir WhatsApp. En la pantalla final, el botón abre el número correspondiente a la sede elegida con los datos de la solicitud; el paciente debe adjuntar y enviar los soportes desde WhatsApp para que el equipo los revise. La página no recibe esos soportes. El formulario de cita aún conserva los datos de la solicitud en `localStorage` del navegador, por lo que la demostración debe usar datos ficticios. Pendiente revisar visualmente la pantalla final; no se enviaron mensajes.
+- **Implementado localmente (2026-12-11):** el mismo proceso aplica a Valledupar y Atánquez. La instrucción y confirmación muestran el WhatsApp elegido: Valledupar `+57 310 560 6873` o Atánquez `+57 322 499 3463`. En ambos casos, el paciente adjunta los soportes dentro de WhatsApp; el sitio no los recibe ni guarda.
 - **Siguiente paso:** compartir enlaces de Maps y confirmar la distribución de servicios por sede; reintentar la vista visual local desde un navegador con acceso al servidor. Detalles en [[plan-de-mejora]].
 - **Histórico (2026-11-06):** el propietario confirmó la asignación de las direcciones y horarios a Atánquez y Valledupar.
 - **Confirmado (2026-11-11):** reexaminados directamente los volantes, fachadas y medios incrustados del membrete en `Docs/`; el inventario y el resultado actualizado por sede están en [[documentos-y-activos]] y [[plan-de-mejora]]. El Paso 1 sigue completado con hallazgos ampliados. No se modificó el sitio.

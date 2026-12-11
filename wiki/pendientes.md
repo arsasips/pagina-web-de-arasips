@@ -2,7 +2,7 @@
 tipo: pendientes
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-11-19
+actualizado: 2026-12-11
 tags: [pendientes]
 fuentes: ["../src/data/mockData.ts", "[[documentos-y-activos]]"]
 ---
@@ -16,6 +16,7 @@ fuentes: ["../src/data/mockData.ts", "[[documentos-y-activos]]"]
 - **Resuelto (2026-11-19):** logo local integrado en el encabezado y el pie compartidos por ambas sedes; paleta modernizada desde los tonos del logo. Pendiente revisar cabecera móvil. Las fachadas propias de ambas sedes ya se integraron.
 - **Resuelto para el repositorio (2026-10-29):** retirados de los datos iniciales los registros de cita con información identificable y los testimonios no verificados. También se retiraron las identificaciones de muestra del portal y se añadió una migración local que filtra únicamente las dos claves de citas demo (`rec-001`, `rec-002`) y cuatro IDs de testimonios demo (`test-1` a `test-4`).
 - **Pendiente antes de usar funciones con datos reales:** las citas y testimonios se guardan en `localStorage` sin backend ni autenticación institucional. Mantener estas funciones solo para demostración hasta que exista un destino seguro y autorizado.
+- **Implementado (2026-12-11):** después de completar el proceso de agendamiento, el paciente abre el WhatsApp de la sede elegida (Valledupar o Atánquez) desde la pantalla final y adjunta allí los soportes; la pantalla indica el número de destino y la página no los carga ni guarda. **Pendiente:** comprobar qué personas tienen acceso a las cuentas/dispositivos de WhatsApp para cumplir el requisito de que solo la trabajadora autorizada los vea.
 - **Confirmado:** dependencias instaladas y `package-lock.json` creado. `npm run lint` y `npm run build` pasaron.
 - **Confirmado:** el commit inicial ya está en el repositorio público `arsasips/pagina-web-de-arasips`, rama `main`.
 - **Resuelto parcialmente (2026-11-06):** el propietario confirmó dirección y horarios de Atánquez y Valledupar. La web aún contiene valores anteriores y no se ha actualizado.

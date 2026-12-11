@@ -522,6 +522,17 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 />
               </div>
 
+              <div className="rounded-2xl border border-amber-300 bg-amber-50 p-3 text-xs leading-relaxed text-amber-950">
+                Demostración local: usa datos ficticios. La solicitud queda guardada solo en este navegador y no llega a la IPS. No cargues aquí los soportes: envíalos directamente en el chat de WhatsApp de la sede.
+              </div>
+
+              <div className="rounded-2xl border border-[#004090]/20 bg-[#F2F8FE] p-4">
+                <p className="mb-2 text-xs font-bold text-[#004090]">Envía tus soportes al terminar</p>
+                <p className="text-[11px] leading-relaxed text-[#424751]">
+                  Completa primero la solicitud. En la pantalla final abrirás el WhatsApp de la sede {sede} ({SEDES_DATA[sede === 'Valledupar' ? 'valledupar' : 'atanquez'].whatsappFormatted}); adjunta allí la orden y los documentos solicitados y envía el mensaje para que el equipo los revise. Esta página no recibe ni almacena los soportes.
+                </p>
+              </div>
+
               <div className="flex justify-between pt-2">
                 <button
                   type="button"
@@ -553,11 +564,11 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   Radicado: {createdAppointment.confirmationCode}
                 </span>
                 <h4 className="font-heading font-bold text-xl text-[#004090] mt-2">
-                  ¡Cita Registrada en Sistema!
+                  Solicitud lista para enviar
                 </h4>
                 <p className="text-xs text-[#424751] max-w-md mx-auto mt-1">
-                  Tu solicitud para <strong>{createdAppointment.serviceName}</strong> en la{' '}
-                  <strong>Sede {createdAppointment.sede}</strong> ha sido recibida.
+                  Abre WhatsApp, adjunta tus soportes y envía el mensaje para que el equipo de la{' '}
+                  <strong>Sede {createdAppointment.sede} ({SEDES_DATA[createdAppointment.sede === 'Valledupar' ? 'valledupar' : 'atanquez'].whatsappFormatted})</strong> pueda revisar la solicitud y los documentos.
                 </p>
               </div>
 
@@ -603,7 +614,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
                     <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.78 14.07c-.24.68-1.4 1.25-1.94 1.33-.5.08-1.14.12-3.32-.78-2.6-1.07-4.29-3.71-4.42-3.89-.13-.18-1.05-1.4-1.05-2.67 0-1.27.67-1.89.9-2.15.24-.26.52-.33.7-.33.18 0 .35 0 .5.01.17.01.39-.06.6.46.23.55.78 1.9.85 2.04.07.15.11.32.02.5-.09.19-.14.3-.28.46-.14.17-.3.37-.43.5-.14.14-.29.3-.13.57.17.27.73 1.2 1.57 1.94 1.08.96 1.99 1.26 2.27 1.4.28.14.45.12.62-.07.17-.2.72-.84.92-1.13.19-.28.39-.24.65-.14.26.09 1.66.78 1.95.92.28.15.48.22.55.34.07.13.07.74-.17 1.42z" />
                   </svg>
-                  <span>Enviar y Confirmar en WhatsApp</span>
+                  <span>Abrir WhatsApp, adjuntar soportes y enviar</span>
                 </a>
 
                 <button
