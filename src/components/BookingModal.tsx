@@ -215,7 +215,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                         location_city
                       </span>
                     </div>
-                    <span className="text-xs text-[#727782]">Carrera 15 # 13C - 42, Barrio Obrero</span>
+                    <span className="text-xs text-[#727782]">{SEDES_DATA.valledupar.address}</span>
                     <span className="text-[11px] text-[#004090] font-semibold mt-1">
                       Todas las especialidades
                     </span>
@@ -238,7 +238,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                         nature_people
                       </span>
                     </div>
-                    <span className="text-xs text-[#727782]">Calle 4 # 6-18, Corregimiento</span>
+                    <span className="text-xs text-[#727782]">{SEDES_DATA.atanquez.address}</span>
                     <span className="text-[11px] text-[#004090] font-semibold mt-1">
                       Atención comunitaria territorial
                     </span>

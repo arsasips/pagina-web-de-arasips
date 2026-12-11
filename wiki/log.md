@@ -173,3 +173,18 @@ fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 - Confirmado por el propietario que Atánquez debe tener el mismo flujo ya disponible para Valledupar.
 - Conservado el enrutamiento dinámico por sede y añadido el número de WhatsApp a la instrucción y confirmación: Atánquez `+57 322 499 3463`; Valledupar `+57 310 560 6873`.
 - En ambos casos el paciente debe adjuntar los soportes en WhatsApp; no se cargan en la página. No se envió ninguna solicitud ni mensaje.
+
+## [2026-12-11] diseño | Propuestas para las tarjetas de servicios
+- A petición del propietario, preparados tres conceptos visuales independientes para comparar las tarjetas de “Nuestros Servicios”.
+- Las propuestas muestran una composición clínica luminosa, otra organizada por áreas y otra con servicio protagonista y tarjetas compactas, usando títulos/categorías/descripciones disponibles.
+- No se modificó ni montó nada en la sección de la landing. Pendiente elección o aprobación del propietario.
+
+## [2026-12-11] corrección | Dirección de sede Valledupar
+- El propietario corrigió la dirección de Valledupar a Carrera 17 # 13B bis-14, barrio Alfonso López.
+- La selección de sede en el formulario de citas mostraba una dirección fija obsoleta; ahora usa el dato de `SEDES_DATA`, igual que las demás secciones.
+- La tarjeta de Atánquez también lee la dirección de `SEDES_DATA` para evitar discrepancias. Comprobado el código de la landing; no se publicó.
+
+## [2026-12-11] actualización | Nueva fachada de Atánquez
+- Seleccionada por el propietario la imagen `Docs/.../fachada nueva sede atanquez.jpeg` para reemplazar la fachada anterior.
+- Sustituida la copia técnica `public/images/sede-atanquez-fachada.jpeg`, conservando el nombre/ruta que ya consume la página. SHA-256 de original y copia coincide.
+- Actualizado el inventario de activos. Los dos originales permanecen intactos en Docs.

@@ -2,7 +2,7 @@
 tipo: catálogo
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-11-19
+actualizado: 2026-12-11
 tags: [fuentes, activos, Docs]
 fuentes: ["../Docs/ (originales empresariales; ignorados por Git)", "../src/data/mockData.ts"]
 ---
@@ -34,7 +34,8 @@ La tabla siguiente inventaría el resto de los archivos originales por ruta comp
 
 | Ruta relativa a `Docs/` | Categoría / descripción comprobable | Uso / revisión pendiente |
 |---|---|---|
-| `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/FACHADA SEDE ATANQUE.jpeg` | Foto original revisada visualmente de la fachada de Atánquez; el letrero identifica ARSAS. El propietario pidió usarla como fondo el 2026-11-11. | Copia técnica elegida: `public/images/sede-atanquez-fachada.jpeg`. Original intacto en Docs. La lista visible de servicios aún debe contrastarse con la oferta vigente. |
+| `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/FACHADA SEDE ATANQUE.jpeg` | Foto original revisada visualmente de la fachada de Atánquez usada inicialmente; el letrero identifica ARSAS. | Original conservado en Docs; reemplazada como imagen pública el 2026-12-11 por `fachada nueva sede atanquez.jpeg`. |
+| `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/fachada nueva sede atanquez.jpeg` | Foto original de la fachada renovada de Atánquez, con franja azul y letrero de ARSAS; inspeccionada visualmente. | Seleccionada por el propietario el 2026-12-11. Copia técnica idéntica (SHA-256 verificado) en `public/images/sede-atanquez-fachada.jpeg`; el original permanece intacto en Docs. |
 | `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/REHABILTACION.jpeg` | Volante de rehabilitación integral: neuropediatría, neuropsicología, psicología, fonoaudiología, terapia ocupacional y fisioterapia. Imprime 322 499 3463, 310 560 6873, `arsasipsatanquez@gmail.com` y `arsasipsvalledupar@gmail.com`. | El propietario confirmó el 2026-11-11 que ambos números reciben WhatsApp. La pieza no distribuye claramente los servicios por sede; correos, fechas y asignación de oferta siguen pendientes. |
 | `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/WhatsApp Image 2026-10-01 at 1.39.15 PM.jpeg` | Volante de salud mental: psiquiatría, medicina general, psicología, trabajo social, terapia ocupacional y fisioterapia. | No indica sede ni vigencia; contrastar con la lista actual del propietario antes de publicar. |
 | `Soportes de contenido digital ARSAS IPS-20261029T193507Z-1-001/Soportes de contenido digital ARSAS IPS/FONOAUDIOLIGIA.mp4` | Video de servicio según nombre; no reproducido. | Identificar contenido/personas y autorización. |

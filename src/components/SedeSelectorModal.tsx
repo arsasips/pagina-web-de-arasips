@@ -1,5 +1,6 @@
 import React from 'react';
 import { SedeName } from '../types';
+import { SEDES_DATA } from '../data/mockData';
 
 interface SedeSelectorModalProps {
   isOpen: boolean;
@@ -21,12 +22,12 @@ export const SedeSelectorModal: React.FC<SedeSelectorModalProps> = ({
   const options: { name: SedeName; address: string; icon: string }[] = [
     {
       name: 'Valledupar',
-      address: 'Carrera 17 # 13B bis-14, barrio Alfonso López',
+      address: SEDES_DATA.valledupar.address,
       icon: 'location_city',
     },
     {
       name: 'Atánquez',
-      address: 'Carrera 4 # 6-52',
+      address: SEDES_DATA.atanquez.address,
       icon: 'nature_people',
     },
   ];

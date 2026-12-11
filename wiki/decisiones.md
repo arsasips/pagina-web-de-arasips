@@ -9,6 +9,23 @@ fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas e
 
 # Decisiones
 
+## 2026-12-11 — Usar la nueva fachada de Atánquez
+- **Confirmado por el propietario:** reemplazar la foto de fachada de Atánquez por `fachada nueva sede atanquez.jpeg`, disponible en `Docs/`.
+- **Decisión de implementación:** conservar la ruta técnica `public/images/sede-atanquez-fachada.jpeg` y sustituir su contenido por una copia idéntica del original elegido. La misma ruta la usan la portada y la tarjeta/detalle de sedes.
+- **Conservación:** no se modificaron los originales de `Docs/`; la foto anterior permanece allí.
+- **Fuente:** propietario, conversación 2026-12-11; [[documentos-y-activos]].
+
+## 2026-12-11 — Mantener la dirección de Valledupar sincronizada en todo el sitio
+- **Confirmado por el propietario:** la dirección correcta de la sede Valledupar es Carrera 17 # 13B bis-14, barrio Alfonso López.
+- **Decisión de implementación:** usar `SEDES_DATA.valledupar.address` también en la tarjeta de selección del formulario de citas en lugar de repetir una dirección fija. El resto de vistas consultan esa misma fuente.
+- **Fuente:** propietario, conversación 2026-12-11; `src/data/mockData.ts`.
+
+## 2026-12-11 — Propuestas visuales para tarjetas de servicios (pendiente)
+- **Solicitud del propietario:** rediseñar las tarjetas de “Nuestros Servicios”, visualizar alternativas por separado y no montarlas en la página hasta su aprobación.
+- **Propuesta:** comparar tres composiciones: clínica luminosa, por áreas de atención y una tarjeta principal con tarjetas compactas.
+- **Estado:** solo maqueta de comparación; `src/views/HomeView.tsx` y el sitio no se modifican con este rediseño. Pendiente aprobación de una variante o indicaciones para ajustarla.
+- **Fuente:** propietario, conversación 2026-12-11; [[estado-del-proyecto]], [[pendientes]].
+
 ## 2026-12-11 — Aplicar envío de soportes también a Atánquez
 - **Confirmado por el propietario:** el flujo de completar la solicitud y enviar los soportes por WhatsApp debe funcionar también al agendar en Atánquez.
 - **Decisión de implementación:** mantener el destino dinámico de WhatsApp por sede y mostrar en la instrucción/confirmación el número correspondiente; Atánquez abre `+57 322 499 3463`, Valledupar `+57 310 560 6873`. El paciente adjunta y envía los archivos manualmente dentro del chat.
