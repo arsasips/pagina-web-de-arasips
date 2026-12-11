@@ -193,3 +193,7 @@ fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 - Confirmado que el proceso de adjuntar los soportes por WhatsApp también debe funcionar al solicitar una cita en Valledupar.
 - El formulario ahora restaura la sede preseleccionada al abrirse, incluso si la sede elegida cambió desde la última apertura; el destino del WhatsApp sigue el registro de la solicitud.
 - Se mantienen los archivos fuera de la página. Sin enviar solicitudes ni mensajes.
+
+## [2026-12-11] ajuste | Lista de soportes para enviar por WhatsApp
+- Por indicación del propietario, añadida a la pantalla de datos y a la confirmación la lista: autorización, orden de servicio, historia clínica y documento de identidad del paciente.
+- El paciente verá la lista antes de terminar y podrá revisarla mientras prepara el mensaje de WhatsApp de la sede elegida. Los archivos no se suben a la página.

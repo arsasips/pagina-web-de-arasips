@@ -9,6 +9,12 @@ fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas e
 
 # Decisiones
 
+## 2026-12-11 — Mostrar la lista de soportes requeridos para la cita
+- **Confirmado por el propietario:** indicar que el paciente debe adjuntar autorización, orden de servicio, historia clínica y documento de identidad.
+- **Decisión de implementación:** mostrar estos cuatro documentos como lista de verificación en los pasos de datos y confirmación. La confirmación recuerda adjuntarlos dentro del chat de WhatsApp de la sede seleccionada.
+- **Límite confirmado:** los soportes se envían en WhatsApp y no se cargan ni almacenan en la página.
+- **Fuente:** propietario, conversación 2026-12-11; [[estado-del-proyecto]].
+
 ## 2026-12-11 — Sincronizar la sede al abrir la solicitud de cita
 - **Solicitud del propietario:** aplicar en Valledupar el mismo proceso de finalizar la cita y adjuntar los soportes en WhatsApp.
 - **Decisión de implementación:** conservar el destino de WhatsApp basado en la sede de la solicitud y sincronizar la sede preseleccionada cada vez que se abre el formulario. Valledupar dirige a `+57 310 560 6873`; Atánquez a `+57 322 499 3463`.

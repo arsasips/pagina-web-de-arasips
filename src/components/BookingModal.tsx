@@ -2,6 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { SERVICES_DATA, SEDES_DATA } from '../data/mockData';
 import { AppointmentRecord } from '../types';
 
+const REQUIRED_SUPPORT_DOCUMENTS = [
+  'Autorización',
+  'Orden de servicio',
+  'Historia clínica',
+  'Documento de identidad del paciente',
+];
+
 interface BookingModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -537,8 +544,16 @@ export const BookingModal: React.FC<BookingModalProps> = ({
               <div className="rounded-2xl border border-[#004090]/20 bg-[#F2F8FE] p-4">
                 <p className="mb-2 text-xs font-bold text-[#004090]">Envía tus soportes al terminar</p>
                 <p className="text-[11px] leading-relaxed text-[#424751]">
-                  Completa primero la solicitud. En la pantalla final abrirás el WhatsApp de la sede {sede} ({SEDES_DATA[sede === 'Valledupar' ? 'valledupar' : 'atanquez'].whatsappFormatted}); adjunta allí la orden y los documentos solicitados y envía el mensaje para que el equipo los revise. Esta página no recibe ni almacena los soportes.
+                  Completa primero la solicitud. En la pantalla final abrirás el WhatsApp de la sede {sede} ({SEDES_DATA[sede === 'Valledupar' ? 'valledupar' : 'atanquez'].whatsappFormatted}); adjunta allí estos documentos y envía el mensaje para que el equipo los revise. Esta página no recibe ni almacena los soportes.
                 </p>
+                <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-semibold text-[#1c1c17]">
+                  {REQUIRED_SUPPORT_DOCUMENTS.map((document) => (
+                    <li key={document} className="flex items-center gap-2">
+                      <span className="material-symbols-outlined text-[16px] text-[#004090]" aria-hidden="true">check_circle</span>
+                      <span>{document}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               <div className="flex justify-between pt-2">
@@ -578,6 +593,19 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   Abre WhatsApp, adjunta tus soportes y envía el mensaje para que el equipo de la{' '}
                   <strong>Sede {createdAppointment.sede} ({SEDES_DATA[createdAppointment.sede === 'Valledupar' ? 'valledupar' : 'atanquez'].whatsappFormatted})</strong> pueda revisar la solicitud y los documentos.
                 </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#004090]/20 bg-[#F2F8FE] p-4 text-left">
+                <p className="text-xs font-bold text-[#004090]">Antes de enviar, adjunta por WhatsApp:</p>
+                <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-semibold text-[#1c1c17]">
+                  {REQUIRED_SUPPORT_DOCUMENTS.map((document) => (
+                    <li key={document} className="flex items-center gap-2">
+                      <span className="material-symbols-outlined text-[16px] text-[#004090]" aria-hidden="true">check_circle</span>
+                      <span>{document}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-3 text-[11px] leading-relaxed text-[#424751]">Los archivos se adjuntan en WhatsApp; no se cargan ni se guardan en esta página.</p>
               </div>
 
               {/* Summary Card */}
