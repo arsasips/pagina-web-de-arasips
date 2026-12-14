@@ -20,7 +20,7 @@ fuentes: ["../src/data/mockData.ts", "[[documentos-y-activos]]"]
 - **Pendiente de aprobación:** elegir o ajustar una de las tres propuestas visuales para las tarjetas de “Nuestros Servicios”. Ninguna variante está montada en la landing.
 - **Resuelto (2026-12-11):** dirección de Valledupar corregida en la tarjeta de sede del formulario de citas y vinculada a la fuente común de direcciones; las demás secciones ya usan esa misma dirección.
 - **Resuelto (2026-12-11):** al abrir el formulario se sincroniza la sede seleccionada para dirigir la solicitud y los soportes al WhatsApp correspondiente de Valledupar o Atánquez.
-- **Resuelto (2026-12-11):** el formulario muestra en los pasos de datos y confirmación los soportes indicados por el propietario: autorización, orden de servicio, historia clínica y documento de identidad; se adjuntan por WhatsApp.
+- **Resuelto (2026-12-14):** el formulario muestra en los pasos de datos y confirmación los cinco soportes indicados por el propietario: autorización, orden de servicio, historia clínica, documento de identidad y ADRES actualizado; se adjuntan por WhatsApp.
 - **Confirmado:** dependencias instaladas y `package-lock.json` creado. `npm run lint` y `npm run build` pasaron.
 - **Confirmado:** el commit inicial ya está en el repositorio público `arsasips/pagina-web-de-arasips`, rama `main`.
 - **Resuelto (2026-12-11; datos confirmados el 2026-11-06):** dirección y horarios de ambas sedes reflejados en la web; la tarjeta del formulario usa ahora la misma dirección confirmada de Valledupar que las demás secciones.

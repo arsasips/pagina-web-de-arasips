@@ -9,6 +9,11 @@ fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas e
 
 # Decisiones
 
+## 2026-12-14 — Añadir ADRES actualizado a los documentos de cita
+- **Confirmado por el propietario:** incluir también el ADRES actualizado en los documentos solicitados al paciente.
+- **Decisión de implementación:** agregarlo a la lista que se muestra en los datos y confirmación del agendamiento para ambas sedes; se adjunta en WhatsApp junto con los demás soportes.
+- **Fuente:** propietario, conversación 2026-12-14; `src/components/BookingModal.tsx`.
+
 ## 2026-12-14 — Corregir y ampliar el directorio de Valledupar
 - **Indicación del propietario:** Liliana Echavez es fisioterapeuta, no terapeuta ocupacional. Lina Cristina Romero Padilla, terapeuta ocupacional que ya figura en Atánquez, también debe mostrarse en Valledupar.
 - **Decisión de implementación:** corregir la especialidad de Liliana y asociar el registro existente de Lina a ambas sedes, conservando su foto y perfil actuales para evitar duplicados.

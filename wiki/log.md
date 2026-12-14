@@ -201,3 +201,7 @@ fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 - Corregida a Fisioterapia la especialidad de Liliana Echavez en Valledupar, según indicación del propietario.
 - Lina Cristina Romero Padilla conserva Terapia Ocupacional y ahora está vinculada a Atánquez y Valledupar usando una sola ficha e imagen.
 - Cambio local; pendiente de compilación y revisión visual. No publicado.
+
+## [2026-12-14] ajuste | Añadir ADRES actualizado a los documentos de cita
+- Agregado “ADRES actualizado” a la lista de documentos que los pacientes deben adjuntar por WhatsApp.
+- La lista se presenta en el flujo de solicitud y confirmación para ambas sedes; la página no recibe ni guarda los archivos.

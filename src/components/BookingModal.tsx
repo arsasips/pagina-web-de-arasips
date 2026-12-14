@@ -7,6 +7,7 @@ const REQUIRED_SUPPORT_DOCUMENTS = [
   'Orden de servicio',
   'Historia clínica',
   'Documento de identidad del paciente',
+  'ADRES actualizado',
 ];
 
 interface BookingModalProps {
