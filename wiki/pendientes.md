@@ -2,7 +2,7 @@
 tipo: pendientes
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-12-11
+actualizado: 2026-12-14
 tags: [pendientes]
 fuentes: ["../src/data/mockData.ts", "[[documentos-y-activos]]"]
 ---

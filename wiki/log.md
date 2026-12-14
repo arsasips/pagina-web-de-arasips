@@ -2,7 +2,7 @@
 tipo: registro
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-12-11
+actualizado: 2026-12-14
 tags: [log]
 fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 ---
@@ -197,3 +197,7 @@ fuentes: ["[[index]]", "[[documentos-y-activos]]"]
 ## [2026-12-11] ajuste | Lista de soportes para enviar por WhatsApp
 - Por indicación del propietario, añadida a la pantalla de datos y a la confirmación la lista: autorización, orden de servicio, historia clínica y documento de identidad del paciente.
 - El paciente verá la lista antes de terminar y podrá revisarla mientras prepara el mensaje de WhatsApp de la sede elegida. Los archivos no se suben a la página.
+## [2026-12-14] directorio | Profesiones y sedes de profesionales
+- Corregida a Fisioterapia la especialidad de Liliana Echavez en Valledupar, según indicación del propietario.
+- Lina Cristina Romero Padilla conserva Terapia Ocupacional y ahora está vinculada a Atánquez y Valledupar usando una sola ficha e imagen.
+- Cambio local; pendiente de compilación y revisión visual. No publicado.

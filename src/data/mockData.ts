@@ -217,7 +217,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     id: 'atanquez-terapia-ocupacional-lina-romero',
     name: 'Lina Cristina Romero Padilla',
     specialty: 'Terapia Ocupacional',
-    sedes: ['Atánquez'],
+    sedes: ['Atánquez', 'Valledupar'],
     image: '/images/profesionales/lina-romero-padilla.jpeg',
     bio: 'Busca promover la autonomía, independencia y bienestar de las personas, fortaleciendo sus habilidades físicas, cognitivas, emocionales y sociales mediante actividades significativas que favorecen su participación y desempeño en las actividades de la vida diaria.',
   },
@@ -271,7 +271,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
   {
     id: 'valledupar-terapia-ocupacional-liliana-echavez',
     name: 'Liliana Echavez',
-    specialty: 'Terapia Ocupacional',
+    specialty: 'Fisioterapia',
     sedes: ['Valledupar'],
     image: '/images/profesionales/liliana-echavez.jpeg',
   },

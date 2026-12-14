@@ -2,12 +2,17 @@
 tipo: decisiones
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-12-11
+actualizado: 2026-12-14
 tags: [decisiones]
 fuentes: ["../AGENTS.md", "[[documentos-y-activos]]", "Propietario, respuestas en conversación 2026-11-06"]
 ---
 
 # Decisiones
+
+## 2026-12-14 — Corregir y ampliar el directorio de Valledupar
+- **Indicación del propietario:** Liliana Echavez es fisioterapeuta, no terapeuta ocupacional. Lina Cristina Romero Padilla, terapeuta ocupacional que ya figura en Atánquez, también debe mostrarse en Valledupar.
+- **Decisión de implementación:** corregir la especialidad de Liliana y asociar el registro existente de Lina a ambas sedes, conservando su foto y perfil actuales para evitar duplicados.
+- **Fuente:** propietario, conversación 2026-12-14; directorio `src/data/mockData.ts`.
 
 ## 2026-12-11 — Mostrar la lista de soportes requeridos para la cita
 - **Confirmado por el propietario:** indicar que el paciente debe adjuntar autorización, orden de servicio, historia clínica y documento de identidad.

@@ -2,7 +2,7 @@
 tipo: estado
 estado: vigente
 creado: 2026-10-29
-actualizado: 2026-12-11
+actualizado: 2026-12-14
 tags: [proyecto, estado]
 fuentes: ["../package.json", "../README.md", "../metadata.json"]
 ---
@@ -43,6 +43,7 @@ fuentes: ["../package.json", "../README.md", "../metadata.json"]
 - **Actualizada localmente (2026-12-11):** fachada de Atánquez sustituida por `Docs/.../fachada nueva sede atanquez.jpeg`. Se reemplazó solo la copia técnica `public/images/sede-atanquez-fachada.jpeg`, preservando el original nuevo y la foto anterior en `Docs/`; el código ya usa esa ruta para portada y sede.
 - **Ajuste local (2026-12-11):** al abrir el formulario, la sede preseleccionada de la página vuelve a aplicarse al paso 1. Valledupar muestra su número en el flujo y la solicitud final enruta al WhatsApp de Valledupar (`+57 310 560 6873`); Atánquez continúa con su número correspondiente. Los soportes se adjuntan dentro del chat, no en el sitio.
 - **Implementado localmente (2026-12-11):** el formulario muestra la lista de soportes para adjuntar en WhatsApp, tanto antes de finalizar como en la pantalla final: autorización, orden de servicio, historia clínica y documento de identidad del paciente. No se reciben ni guardan archivos en el sitio.
+- **Implementado localmente (2026-12-14):** corregida la profesión de Liliana Echavez en Valledupar a Fisioterapia, según la indicación del propietario. Lina Cristina Romero Padilla, ya registrada como terapeuta ocupacional en Atánquez, ahora aparece también asociada a Valledupar con su perfil y fotografía existentes.
 - **Siguiente paso:** compartir enlaces de Maps y confirmar la distribución de servicios por sede; reintentar la vista visual local desde un navegador con acceso al servidor. Detalles en [[plan-de-mejora]].
 - **Histórico (2026-11-06):** el propietario confirmó la asignación de las direcciones y horarios a Atánquez y Valledupar.
 - **Confirmado (2026-11-11):** reexaminados directamente los volantes, fachadas y medios incrustados del membrete en `Docs/`; el inventario y el resultado actualizado por sede están en [[documentos-y-activos]] y [[plan-de-mejora]]. El Paso 1 sigue completado con hallazgos ampliados. No se modificó el sitio.
